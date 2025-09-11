@@ -257,6 +257,7 @@ justify-content: center;
   justify-content: center;
   width: 100%;
   height: 100%;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 
@@ -283,7 +284,7 @@ margin-top: 8px;
 .icon-list-item {
   width: 40px;
   height: 40px;
-  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1)
+  
 }
 
 .team-item {
@@ -474,7 +475,7 @@ margin: 0 auto;
 .footer-item {
    display: flex;
   gap: 16px;
-  margin-top: 16px;
+ 
 }
 
 
@@ -486,10 +487,14 @@ margin: 0 auto;
   display: flex;
   align-items: center;
   justify-content: center;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1)
 }
 .footer-icon-link:hover {
   background-color: #31d0aa;
 }
 .footer-icon-link:focus {
    background-color: #31d0aa;
+}
+.footer-social-p {
+  margin-bottom: 16px;
 }
