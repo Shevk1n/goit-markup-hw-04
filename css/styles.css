@@ -56,10 +56,12 @@ margin: 0 auto;
 .header {
     border-bottom: 1px solid #e7e9fc;
     box-shadow: 0px 2px 1px rgba(46, 47, 66, 0.08), 0px 1px 1px rgba(46, 47, 66, 0.16), 0px 1px 6px rgba(46, 47, 66, 0.08);
+    
 }
  .header-container {
     display: flex;
     align-items: center;
+    
  }
  .header-navigation {
     display: flex;
@@ -161,7 +163,7 @@ margin: 0 auto;
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;
-  
+  margin:0 auto;
 }
  
 .hero-title {
@@ -261,7 +263,6 @@ justify-content: center;
 
 .team-icon {
   fill: #f4f4fd;
-  
 }
 .social-list:focus {
 background-color: #404bbf;
@@ -277,10 +278,12 @@ background-color: #404bbf;
 display: flex;
 justify-content: center;
 gap: 24px;
+margin-top: 8px;
 }
 .icon-list-item {
   width: 40px;
   height: 40px;
+  transition: background-color 250ms cubic-bezier(0.4, 0, 0.2, 1)
 }
 
 .team-item {
@@ -463,20 +466,30 @@ margin: 0 auto;
 
 }
 .footer-item-list {
-  display: flex;
-  gap: 16px;
+ 
   width: 40px;
   height: 40px;
   
 }
-.team-icon {
+.footer-item {
+   display: flex;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+
+.footer-icon-link {
+  width: 100%;
+  height: 100%;
   background-color: #4d5ae5;
   border-radius: 50%;
   display: flex;
   align-items: center;
   justify-content: center;
-  
 }
-.team-icon:hover {
+.footer-icon-link:hover {
   background-color: #31d0aa;
+}
+.footer-icon-link:focus {
+   background-color: #31d0aa;
 }
